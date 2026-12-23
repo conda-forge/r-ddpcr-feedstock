@@ -3,7 +3,7 @@
 
 package:
   name: r-ddpcr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 698ae3b1f89495f955d063ef68fd90f3aaf2a3088f09ba199af9cdb7ee192dd2
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
